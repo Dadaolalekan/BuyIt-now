@@ -1,4 +1,4 @@
-// checkout.js - Ensure you are using this version
+
 
 document.addEventListener('DOMContentLoaded', () => {
     // ... (Your total display logic remains the same) ...
@@ -24,16 +24,15 @@ document.addEventListener('DOMContentLoaded', () => {
     } else if (finalTotalElement) {
         finalTotalElement.textContent = '$0.00';
         document.getElementById('summary-subtotal').textContent = '$0.00';
-        // alert('Your cart session expired or is empty. Please return to the cart.');
+  
     }
 
 
     // --- Pay Now Button Logic ---
     document.getElementById('pay-now-btn').addEventListener('click', (event) => {
-        event.preventDefault(); // Stop the button from acting like a form submit (which would reload the page)
+        event.preventDefault();
 
-        // 1. **FORM VALIDATION** would happen here in a real application.
-        // For simplicity, we skip it and assume valid input.
+    
         
         const total = parseFloat(localStorage.getItem('finalOrderTotal'));
 
@@ -48,7 +47,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 // Clear cart and redirect after successful payment
                 localStorage.removeItem('cartItems'); 
                 localStorage.removeItem('finalOrderTotal');
-                window.location.href = 'index.html'; // Redirect to the homepage or a confirmation page
+                window.location.href = 'index.html';
             }, 1500);
 
         } else {
