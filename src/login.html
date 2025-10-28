@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="w-90% m-auto">
+     <!-- navigation bar -->
+  <nav
+    class="bg-white shadow h-[80px] px-4 md:px-10 sm:px-6 lg:px-20 flex items-center justify-between fixed top-0 left-0 w-full z-50">
+
+    <!-- Logo -->
+    <div>
+      <img class="h-[30px]" src="../media/Logooooooo.svg" alt="Logo">
+    </div>
+
+    <!-- search bar (hidden on small screen) -->
+    <div class="hidden md:flex flex-1 max-w-lg mx-4">
+      <input type="text" placeholder="search products..."
+        class="w-[400px] h-[42px] ml-[30px] pl-[24px] rounded-[10px] text-[#4B5563] bg-[#F8F8F8]">
+    </div>
+
+    <!-- Login / Sign Up buttons -->
+    <div class="hidden md:flex items-center gap-[16px]">
+        <a href="http://127.0.0.1:5500/src/login.html">
+      <button
+        class="text-[#111827] border border-[#E5E7EB] rounded-full px-5 py-2 text-[15px] font-medium hover:bg-[#F3F4F6] transition">
+        Login
+      </button>
+      </a>
+
+      <a href="http://127.0.0.1:5500/src/signup.html">
+      <button
+        class="bg-[#111827] text-white rounded-full px-5 py-2 text-[15px] font-medium hover:bg-[#1F2937] transition">
+        Sign Up
+      </button>
+      </a>
+    </div>
+
+    <!-- Hamburger (visible on small screens) -->
+    <button class="md:hidden flex items-center">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+        stroke="currentColor" class="w-7 h-7 text-gray-800">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 5.25h16.5M3.75 12h16.5m-16.5 6.75h16.5" />
+      </svg>
+    </button>
+  </nav>
+
+    <div class="bg-gray-50 min-h-screen flex items-center justify-center p-6">
+        <div class="max-w-sm w-full  ">
+            <!-- Main Sign Up Card -->
+            <div class="bg-white border border-gray-300 rounded-sm p-8 mb-4  ">
+                <!-- Instagram Logo -->
+                <div class="text-center mb-8">
+                    <h1 class="text-3xl font-bold instagram-gradient bg-clip-text text-black mb-4">
+                        Login
+                    </h1>
+                    <!-- <p class="text-gray-600 font-semibold text-sm">
+                    Log In to see photos and videos from your friends.
+                </p> -->
+                </div>
+
+                <!-- Sign Up Form -->
+                <form id="login-form" class="space-y-3">
+                    <input id="email" type="email" placeholder="Email" class="inpStyle" />
+
+                    <input id="password" type="password" placeholder="Password" class="inpStyle" />
+
+                    <button id="login-btn"
+                        class="w-full bg-black hover:bg-gray-950 text-white font-semibold py-2 px-4 rounded-sm text-sm mt-4">
+                        Log In
+                    </button>
+                   <p id="error-message"></p>
+                  
+
+                </form>
+
+                <!-- Terms -->
+                <div class="text-center mt-6">
+                    <p id="error-message" class="text-red-900 mb-3"></p>
+                    <p class="text-xs text-gray-500 leading-4">
+                        By Logging In, you agree to our
+                        <a href="#" class="text-gray-900 font-semibold">Terms</a>,
+                        <a href="#" class="text-gray-900 font-semibold">Privacy Policy</a>
+                        and
+                        <a href="#" class="text-gray-900 font-semibold">Cookies Policy</a>.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Login Link Card -->
+            <div class="bg-white border border-gray-300 rounded-sm p-6 text-center">
+                <p class="text-sm text-gray-500">
+                    Do not have an account?
+                    <a href="./signup.html" class="text-black font-semibold hover:text-gray-900">Sign Up</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer section -->
+    <section class=" border-2 border-[#E5E7EB] border-r-0 border-l-0">
+        
+        <div class="w-[90%] mt-[60px] mb-[60px] m-auto grid  xl:grid-cols-4 md:grid-cols-3 md:space-y-[20px]">
+            <div class="space-y-2">
+
+                <div>
+                    <img class="pb-[20px]" src="../media/Logooooooo.svg" alt="">
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <span><img src="../media/facebook.svg" alt=""></span>
+                    <p class="text-[#4B5563]">Facebook</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <span><img src="../media/youtube.svg" alt=""></span>
+                    <p class="text-[#4B5563]">Youtube</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <span><img src="../media/telegram.svg" alt=""></span>
+                    <p class="text-[#4B5563]">Telegram</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <span><img src="../media/twitter.svg" alt=""></span>
+                    <p class="text-[#4B5563]">Twitter</p>
+                </div>
+            </div>
+
+            <div class="space-y-2">
+
+                <div>
+                    <p class="font-semibold pb-[20px]">Getting Started</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+
+                    <p class="text-[#4B5563]">Release Note</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <p class="text-[#4B5563]">Upgrade Guide</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+
+                    <p class="text-[#4B5563]">Browser Support</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <p class="text-[#4B5563]">Dark Mode</p>
+                </div>
+            </div>
+
+            <div class="space-y-2">
+
+                <div>
+                    <p class="font-semibold pb-[20px]">Explore</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+
+                    <p class="text-[#4B5563]">Prototyping</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <p class="text-[#4B5563]">Design Systems</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+
+                    <p class="text-[#4B5563]">Pricing</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <p class="text-[#4B5563]">Security</p>
+                </div>
+            </div>
+
+            <div class="space-y-2">
+
+                <div>
+                    <p class="font-semibold pb-[20px]">Community</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+
+                    <p class="text-[#4B5563]">Discussion Forms</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <p class="text-[#4B5563]">Code of conduct</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+
+                    <p class="text-[#4B5563]">Contributing</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <p class="text-[#4B5563]">API Reference</p>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+
+<script type="module" src="login.js"></script>
+</body>
+
+</html>

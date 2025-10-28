@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessory Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-['Red_Hat_Display'] bg-[#FAFAFA]">
+
+  <!-- === NAVBAR === -->
+  <nav class="flex justify-between items-center w-[90%] m-auto py-5">
+    <div class="flex items-center space-x-2">
+      <img src="./logo.svg" alt="Logo" class="h-8">
+      <p class="font-bold text-xl text-[#111827]">SoftGlow</p>
+    </div>
+    <ul class="hidden md:flex items-center space-x-8 text-[#4B5563] font-medium">
+      <li><a href="#" class="hover:text-[#111827]">Home</a></li>
+      <li><a href="#" class="hover:text-[#111827]">Shop</a></li>
+      <li><a href="#" class="hover:text-[#111827]">About</a></li>
+      <li><a href="#" class="hover:text-[#111827]">Contact</a></li>
+    </ul>
+    <button class="bg-[#111827] text-white px-5 py-2 rounded-full hover:bg-[#333] transition">Cart</button>
+  </nav>
+
+  <!-- === HERO SECTION (unchanged) === -->
+  <section class="w-[90%] m-auto flex flex-col md:flex-row justify-between items-center py-10 md:py-20">
+    <div class="md:w-1/2 space-y-6">
+      <h1 class="text-[38px] md:text-[54px] font-bold text-[#111827] leading-tight">
+        Accessories that <br><span class="text-[#6F7782]">define your style.</span>
+      </h1>
+      <p class="text-[#4B5563] text-[16px] md:text-[18px]">
+        Discover trendy, minimalist accessories crafted with soft tones and premium materials.
+      </p>
+      <div class="flex space-x-4">
+        <button class="bg-[#111827] text-white px-6 py-3 rounded-full hover:bg-[#333] transition">Shop Now</button>
+        <button class="border border-[#111827] text-[#111827] px-6 py-3 rounded-full hover:bg-[#111827] hover:text-white transition">Learn More</button>
+      </div>
+    </div>
+    <div class="md:w-1/2 mt-10 md:mt-0">
+      <img src="./hero-image.svg" alt="Hero Image" class="rounded-2xl shadow-lg">
+    </div>
+  </section>
+
+  <!-- === RECOMMENDATIONS SECTION (fixed images) === -->
+  <section class="w-[90%] m-auto py-[30px]">
+    <div>
+      <p class="md:text-[36px] pb-[20px] pt-[30px] text-[34px] text-[#111827] font-semibold ">
+        Recommendations.
+        <span class="text-[#6F7782] font-semibold">Best matching products for you</span>
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 md:gap-8">
+      <!-- Card 1 -->
+      <div class="bg-white rounded-[16px] border border-[#F1F1F2] overflow-hidden shadow-sm hover:shadow-md transition transform hover:scale-[1.01]">
+        <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=1200&q=80" alt="Pastel Handbag" class="w-full h-[260px] object-cover">
+        <div class="p-4 md:p-6 flex justify-between items-start">
+          <div>
+            <p class="text-[15px] text-[#111827] font-semibold">Pastel Handbag</p>
+            <p class="text-[13px] text-[#4B5563]">Soft leather with gold detailing</p>
+            <div class="flex items-center space-x-2 pt-3">
+              <img class="rounded-[70px] h-6" src="https://cdn-icons-png.flaticon.com/512/2107/2107957.png" alt="rating">
+              <p class="text-[13px] text-[#111827]">4.9 (98)</p>
+            </div>
+          </div>
+          <div class="text-right">
+            <p class="text-[15px] text-[#111827] font-semibold">$65</p>
+            <p class="text-[13px] text-[#4B5563] line-through">$89</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-[16px] border border-[#F1F1F2] overflow-hidden shadow-sm hover:shadow-md transition transform hover:scale-[1.01]">
+        <img src="https://images.unsplash.com/photo-1618354691373-d851c5d3b06f?auto=format&fit=crop&w=1200&q=80" alt="Elegant Wristwatch" class="w-full h-[260px] object-cover">
+        <div class="p-4 md:p-6 flex justify-between items-start">
+          <div>
+            <p class="text-[15px] text-[#111827] font-semibold">Elegant Wristwatch</p>
+            <p class="text-[13px] text-[#4B5563]">Minimalist rose gold</p>
+            <div class="flex items-center space-x-2 pt-3">
+              <img class="rounded-[70px] h-6" src="https://cdn-icons-png.flaticon.com/512/2107/2107957.png" alt="rating">
+              <p class="text-[13px] text-[#111827]">4.8 (120)</p>
+            </div>
+          </div>
+          <div class="text-right">
+            <p class="text-[15px] text-[#111827] font-semibold">$120</p>
+            <p class="text-[13px] text-[#4B5563] line-through">$149</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-[16px] border border-[#F1F1F2] overflow-hidden shadow-sm hover:shadow-md transition transform hover:scale-[1.01]">
+        <img src="https://images.unsplash.com/photo-1575936123452-b67c3203c357?auto=format&fit=crop&w=1200&q=80" alt="Boho Earrings" class="w-full h-[260px] object-cover">
+        <div class="p-4 md:p-6 flex justify-between items-start">
+          <div>
+            <p class="text-[15px] text-[#111827] font-semibold">Boho Earrings</p>
+            <p class="text-[13px] text-[#4B5563]">Statement chic style</p>
+            <div class="flex items-center space-x-2 pt-3">
+              <img class="rounded-[70px] h-6" src="https://cdn-icons-png.flaticon.com/512/2107/2107957.png" alt="rating">
+              <p class="text-[13px] text-[#111827]">4.7 (76)</p>
+            </div>
+          </div>
+          <div class="text-right">
+            <p class="text-[15px] text-[#111827] font-semibold">$35</p>
+            <p class="text-[13px] text-[#4B5563] line-through">$45</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-white rounded-[16px] border border-[#F1F1F2] overflow-hidden shadow-sm hover:shadow-md transition transform hover:scale-[1.01]">
+        <img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=1200&q=80" alt="Silk Scarf" class="w-full h-[260px] object-cover">
+        <div class="p-4 md:p-6 flex justify-between items-start">
+          <div>
+            <p class="text-[15px] text-[#111827] font-semibold">Silk Scarf</p>
+            <p class="text-[13px] text-[#4B5563]">Soft gradient tones</p>
+            <div class="flex items-center space-x-2 pt-3">
+              <img class="rounded-[70px] h-6" src="https://cdn-icons-png.flaticon.com/512/2107/2107957.png" alt="rating">
+              <p class="text-[13px] text-[#111827]">4.6 (54)</p>
+            </div>
+          </div>
+          <div class="text-right">
+            <p class="text-[15px] text-[#111827] font-semibold">$45</p>
+            <p class="text-[13px] text-[#4B5563] line-through">$59</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- === FOOTER === -->
+  <footer class="w-[90%] m-auto py-10 border-t border-[#E5E7EB] mt-10 text-center text-[#6B7280] text-[14px]">
+    <p>© 2025 SoftGlow Accessories. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

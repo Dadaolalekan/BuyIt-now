@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+
+
+@utility inpStyle {
+  @apply w-full px-3 py-2 bg-gray-50 border border-gray-300 rounded-sm text-sm focus:outline-none focus:border-gray-400 focus:bg-white;
+}

@@ -1,0 +1,550 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="./output.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-white w-auto font-serif max-w-[1600px] m-auto">
+    <!-- navigation bar -->
+    <nav
+        class="bg-white shadow h-[80px] px-4 md:px-10 sm:px-6 lg:px-20 flex items-center justify-between fixed top-0 left-0 w-full z-50">
+
+        <!-- Logo -->
+        <div>
+            <img class="h-[30px]" src="../media/Logooooooo.svg" alt="Logo">
+        </div>
+
+        <!-- search bar (hidden on small screen) -->
+        <div class="hidden md:flex flex-1 max-w-lg mx-4">
+            <input type="text" placeholder="search products..."
+                class="w-[400px] h-[42px] ml-[30px] pl-[24px] rounded-[10px] text-[#4B5563] bg-[#F8F8F8]">
+        </div>
+
+        <!-- Login / Sign Up buttons -->
+        <div class="hidden md:flex items-center gap-[16px]">
+            <a href="http://127.0.0.1:5500/src/login.html">
+                <button
+                    class="text-[#111827] border border-[#E5E7EB] rounded-full px-5 py-2 text-[15px] font-medium hover:bg-[#F3F4F6] transition">
+                    Login
+                </button>
+            </a>
+
+            <a href="http://127.0.0.1:5500/src/signup.html">
+                <button
+                    class="bg-[#111827] text-white rounded-full px-5 py-2 text-[15px] font-medium hover:bg-[#1F2937] transition">
+                    Sign Up
+                </button>
+            </a>
+        </div>
+
+        <!-- Hamburger (visible on small screens) -->
+        <button class="md:hidden flex items-center">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" class="w-7 h-7 text-gray-800">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 5.25h16.5M3.75 12h16.5m-16.5 6.75h16.5" />
+            </svg>
+        </button>
+    </nav>
+
+    <!-- spacer for fixed nav -->
+    <div class="h-[80px]"></div>
+
+    <!-- section 1 -->
+    <!-- hero section -->
+    <section class="w-full relative">
+        <img class="w-full object-cover h-[500px] sm:h-[600px] md:h-[700px]" src="../media/hero-bg.svg"
+            alt="Hero Background">
+
+
+        <!-- hero texts -->
+        <div>
+            <div
+                class="absolute inset-0 flex flex-col items-start justify-center sm:px-10 md:px-[80px] px-6 gap-y-[16px]">
+                <p class="text-[#4B5563] text-[16px] sm:text-[18px] md:text-[20px]"> Starting from: $49.99</p>
+                <p
+                    class="text-[#111827] text-[32px] sm:text-[48px] md:text-[64px] font-semibold max-w-[650px] leading-tight">
+                    Exclusive collection for everyone</p>
+                <button
+                    class="bg-[#111827] text-white text-[16px] pl-[36px] pr-[36px] pb-[20px] pt-[20px] flex gap-x-[10px]  items-center rounded-[9999px] h-[64px]">Explore
+                    now <span><img src="../media/svgg.svg" alt=""></span></button>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- section 2 -->
+    <section class=" bg-white py-[49px] px-4 sm:px-8 md:px-16 lg:px-20 ">
+
+        <div
+            class="md:w-[90%] m-auto   border-2 p-6 sm:p-8 border-[#E5E7EB] w-full gap-y-[24px]  rounded-[16px] md:gap-x-[16px] grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4  items-center ">
+
+            <div
+                class="flex items-center gap-x-[16px] px-[10px] border-[#E5E7EB]  border-l-0 border-t-0 border-b-0 w-full md:border-r-2  md:w-auto">
+                <div>
+                    <img src="../media/shipping.svg" alt="shipping">
+                </div>
+                <div>
+                    <p class="text-[#111827] font-semibold text-[16px]">Free shipping</p>
+                    <p class="text-[#4B5563] text-[13px]">On orders over $50.00</p>
+                </div>
+            </div>
+
+            <div
+                class="flex items-center gap-x-[16px] px-[10px] border-[#E5E7EB] border-l-0 border-t-0 border-b-0 w-full md:border-r-2 sm:w-[48%] md:w-auto">
+                <div>
+                    <img src="../media/very easy.svg" alt="shipping">
+                </div>
+                <div>
+                    <p class="text-[#111827] font-semibold text-[16px]">Very easy to return</p>
+                    <p class="text-[#4B5563] text-[13px]">Just phone number</p>
+                </div>
+            </div>
+
+
+            <div
+                class="flex items-center gap-x-[16px] px-[10px] border-[#E5E7EB]  border-l-0 border-t-0 border-b-0 w-full md:border-r-2 sm:w-[48%] md:w-auto">
+                <div>
+                    <img src="../media/world wide.svg" alt="shipping">
+                </div>
+                <div>
+                    <p class="text-[#111827] font-semibold text-[16px]">Worldwide Delivery</p>
+                    <p class="text-[#4B5563] text-[13px]">Fast delivery Worldwide</p>
+                </div>
+            </div>
+
+            <div
+                class="flex items-center gap-x-[16px] px-[10px] border-[#E5E7EB] border-r-0  border-l-0 border-t-0 border-b-0 w-full  sm:w-[48%] md:w-auto">
+                <div>
+                    <img src="../media/refunds.svg" alt="shipping">
+                </div>
+                <div>
+                    <p class="text-[#111827] font-semibold text-[16px]">Refunds Policy</p>
+                    <p class="text-[#4B5563] text-[13px]">60 days return for any reason</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- section 3 -->
+    <section class="bg-white">
+        <div class="w-[90%] m-auto">
+            <p class="md:text-[36px] pb-[20px] pt-[30px] text-[34px] text-[#111827] font-semibold ">Start exploring.
+                <span class="md:text-[36px]  text-[34px] text-[#6F7782] font-semibold">Good things are waiting for
+                    you</span>
+            </p>
+            <div class="grid xl:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-[20px]">
+
+                <!-- card 1         -->
+                <div
+                    class="  border-2 border-[#E5E7EB] rounded-[16px]  w-full p-[20px] md:p-[20px] flex justify-between items-center">
+                    <!-- texts -->
+                    <div>
+                        <p class="md:text-[20px] text-[18px]  text-[#111827]  font-semibold">For Men's</p>
+                        <p class="text-[14px] text-[#4B5563] font-normal">starting at 24$</p>
+                    </div>
+                    <!-- buttonn -->
+                    <div class="flex items-center">
+                        <button
+                            class="border-2 border-[#E5E7EB] py-[8px] px-[12px] border-r-0 border-t-0 border-b-0 sm:text-[16px] text-[10px] ">SHOP
+                            NOW
+                        </button><span><img src="../media/arrow.svg" alt="arrow"></span>
+                    </div>
+                </div>
+
+
+                <!-- card 2         -->
+                <div
+                    class="  border-2 border-[#E5E7EB] rounded-[16px]  w-full p-[20px] md:p-[30px] flex justify-between items-center">
+                    <!-- texts -->
+                    <div>
+                        <p class="md:text-[20px] text-[18px]  text-[#111827]  font-semibold">For Women's</p>
+                        <p class="text-[14px] text-[#4B5563] font-normal">starting at 24$</p>
+                    </div>
+                    <!-- buttonn -->
+                    <div class="flex items-center">
+                        <button
+                            class="border-2 border-[#E5E7EB] py-[8px] px-[12px] border-r-0 border-t-0 border-b-0 sm:text-[16px] text-[10px] ">SHOP
+                            NOW
+                        </button><span><img src="../media/arrow.svg" alt="arrow"></span>
+                    </div>
+                </div>
+
+
+
+                <!-- card 3         -->
+                <div
+                    class="  border-2 border-[#E5E7EB] rounded-[16px] w-full p-[20px] md:p-[30px] flex justify-between items-center">
+                    <!-- texts -->
+                    <div>
+                        <p class="md:text-[20px] text-[18px]  text-[#111827]  font-semibold">Accessories</p>
+                        <p class="text-[14px] text-[#4B5563] font-normal">starting at 24$</p>
+                    </div>
+                    <!-- buttonn -->
+                    <div class="flex items-center">
+                        <button
+                            class="border-2 border-[#E5E7EB] py-[8px] px-[12px] border-r-0 border-t-0 border-b-0 sm:text-[16px] text-[10px] ">SHOP
+                            NOW
+                        </button><span><img src="../media/arrow.svg" alt="arrow"></span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+
+    <section class="w-[90%] m-auto py-[30px]">
+        <div>
+            <p class="md:text-[36px] pb-[20px] pt-[30px] text-[34px] text-[#111827] font-semibold ">Recommendations.
+                <span class="md:text-[36px]  text-[34px] text-[#6F7782] font-semibold">Best matching products for
+                    you</span>
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 md:gap-8">
+            <!-- Card 1 -->
+            <div
+                class="bg-white rounded-[16px] border border-[#F1F1F2] overflow-hidden shadow-sm hover:shadow-md transition transform hover:scale-[1.01]">
+                <img src="https://www.zatchels.com/cdn/shop/products/sugarcube-pastel-pink-1.jpg?v=1580146595" alt=""
+                    class="w-full h-[260px] object-cover">
+                <div class="p-4 md:p-6 flex justify-between items-start">
+                    <div>
+                        <p class="text-[15px] text-[#111827] font-semibold">Pastel Handbag</p>
+                        <p class="text-[13px] text-[#4B5563]">Soft leather with gold detailing</p>
+                        <div class="flex items-center space-x-2 pt-3">
+                            <img class="rounded-[70px]" src="../media/Vector.svg" alt="">
+                            <p class="text-[13px] text-[#111827]">4.9 (98)</p>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-[15px] text-[#111827] font-semibold">$65</p>
+                        <p class="text-[13px] text-[#4B5563] line-through">$89</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+                class="bg-white rounded-[16px] border border-[#F1F1F2] overflow-hidden shadow-sm hover:shadow-md transition transform hover:scale-[1.01]">
+                <img src="https://s.wsj.net/public/resources/images/BN-GX227_TOT021_P_20150210185156.jpg"
+                    alt="Elegant Wristwatch" class="w-full h-[260px] object-cover">
+                <div class="p-4 md:p-6 flex justify-between items-start">
+                    <div>
+                        <p class="text-[15px] text-[#111827] font-semibold">Elegant Wristwatch</p>
+                        <p class="text-[13px] text-[#4B5563]">Minimalist rose gold</p>
+                        <div class="flex items-center space-x-2 pt-3">
+                            <img class="rounded-[70px]" src="../media/Vector.svg" alt="">
+                            <p class="text-[13px] text-[#111827]">4.8 (120)</p>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-[15px] text-[#111827] font-semibold">$120</p>
+                        <p class="text-[13px] text-[#4B5563] line-through">$149</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div
+                class="bg-white rounded-[16px] border border-[#F1F1F2] overflow-hidden shadow-sm hover:shadow-md transition transform hover:scale-[1.01]">
+                <img src="https://i.pinimg.com/originals/d8/96/c1/d896c14f491041e42b309da1ab0b0394.jpg"
+                    alt="Boho Earrings" alt="Boho Earrings" class="w-full h-[260px] object-cover">
+                <div class="p-4 md:p-6 flex justify-between items-start">
+                    <div>
+                        <p class="text-[15px] text-[#111827] font-semibold">Boho Earrings</p>
+                        <p class="text-[13px] text-[#4B5563]">Statement chic style</p>
+                        <div class="flex items-center space-x-2 pt-3">
+                            <img class="rounded-[70px]" src="../media/Vector.svg" alt="">
+                            <p class="text-[13px] text-[#111827]">4.7 (76)</p>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-[15px] text-[#111827] font-semibold">$35</p>
+                        <p class="text-[13px] text-[#4B5563] line-through">$45</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div
+                class="bg-white rounded-[16px] border border-[#F1F1F2] overflow-hidden shadow-sm hover:shadow-md transition transform hover:scale-[1.01]">
+                <img src="https://www.nersesova.com/media/product/120/image/2025/01/22/4cc9640949eb022d1c1eb6a7e645b329.jpg"
+                    alt="Silk Scarf" class="w-full h-[260px] object-cover">
+                <div class="p-4 md:p-6 flex justify-between items-start">
+                    <div>
+                        <p class="text-[15px] text-[#111827] font-semibold">Silk Scarf</p>
+                        <p class="text-[13px] text-[#4B5563]">Soft gradient tones</p>
+                        <div class="flex items-center space-x-2 pt-3">
+                            <img class="rounded-[70px]" src="../media/Vector.svg" alt="">
+                            <p class="text-[13px] text-[#111827]">4.6 (54)</p>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-[15px] text-[#111827] font-semibold">$45</p>
+                        <p class="text-[13px] text-[#4B5563] line-through">$59</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- === UPDATED Best Sellers (replaces old section 5) === -->
+    <section class="w-[90%] m-auto py-[30px]">
+        <div>
+            <p class="md:text-[36px] pb-[20px] pt-[30px] text-[34px] text-[#111827] font-semibold ">Best Sellers.
+                <span class="md:text-[36px]  text-[34px] text-[#6F7782] font-semibold">Best selling of the month </span>
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+            <!-- Best 1 -->
+            <div
+                class="bg-white rounded-[16px] border border-[#F1F1F2] overflow-hidden shadow-sm hover:shadow-md transition transform hover:scale-[1.01]">
+                <img src="https://4.bp.blogspot.com/-cDAlbyrjyds/V9QMgQmk9VI/AAAAAAAAIbk/YvnNEg_ohEQ1oTlpnG7SpnWl42Agg_EgQCLcB/s1600/Bracelet%2B444d.jpg"
+                    alt="Beaded Bracelet" class="w-full h-[300px] object-cover">
+                <div class="p-5 md:p-6 flex justify-between items-start">
+                    <div>
+                        <p class="text-[15px] text-[#111827] font-semibold">Beaded Bracelet</p>
+                        <p class="text-[13px] text-[#4B5563]">Handmade pastel charm</p>
+                        <div class="flex items-center space-x-2 pt-3">
+                            <img class="rounded-[70px]" src="../media/Vector.svg" alt="">
+                            <p class="text-[13px] text-[#111827]">4.9 (200)</p>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-[15px] text-[#111827] font-semibold">$28</p>
+                        <p class="text-[13px] text-[#4B5563] line-through">$39</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Best 2 -->
+            <div
+                class="bg-white rounded-[16px] border border-[#F1F1F2] overflow-hidden shadow-sm hover:shadow-md transition transform hover:scale-[1.01]">
+                <img src="https://s.alicdn.com/@sc01/kf/H437ef37622b2443f92cd6fc85ae594fdw.jpg" alt="Classic Sunglasses"
+                    class="w-full h-[300px] object-cover">
+                <div class="p-5 md:p-6 flex justify-between items-start">
+                    <div>
+                        <p class="text-[15px] text-[#111827] font-semibold">Classic Sunglasses</p>
+                        <p class="text-[13px] text-[#4B5563]">Timeless shape for all seasons</p>
+                        <div class="flex items-center space-x-2 pt-3">
+                            <img class="rounded-[70px]" src="../media/Vector.svg" alt="">
+                            <p class="text-[13px] text-[#111827]">4.8 (180)</p>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-[15px] text-[#111827] font-semibold">$55</p>
+                        <p class="text-[13px] text-[#4B5563] line-through">$75</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Best 3 -->
+            <div
+                class="bg-white rounded-[16px] border border-[#F1F1F2] overflow-hidden shadow-sm hover:shadow-md transition transform hover:scale-[1.01]">
+                <img src="https://avatars.mds.yandex.net/i?id=3da6973c3d4f49bb1c2aae2757db017977938ac2-4117190-images-thumbs&n=13"
+                    alt="Pearl Necklace" class="w-full h-[300px] object-cover">
+                <div class="p-5 md:p-6 flex justify-between items-start">
+                    <div>
+                        <p class="text-[15px] text-[#111827] font-semibold">Pearl Necklace</p>
+                        <p class="text-[13px] text-[#4B5563]">Subtle shine with modern simplicity</p>
+                        <div class="flex items-center space-x-2 pt-3">
+                            <img class="rounded-[70px]" src="../media/Vector.svg" alt="">
+                            <p class="text-[13px] text-[#111827]">4.9 (220)</p>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-[15px] text-[#111827] font-semibold">$95</p>
+                        <p class="text-[13px] text-[#4B5563] line-through">$120</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Best 4 -->
+            <div
+                class="bg-white rounded-[16px] border border-[#F1F1F2] overflow-hidden shadow-sm hover:shadow-md transition transform hover:scale-[1.01]">
+                <img src="https://s.alicdn.com/@sc04/kf/Ae452ab2b38be4d998d494500cd312ca6S.jpg_720x720q50.jpg"
+                    alt="Anklet Set" class="w-full h-[300px] object-cover">
+                <div class="p-5 md:p-6 flex justify-between items-start">
+                    <div>
+                        <p class="text-[15px] text-[#111827] font-semibold">Anklet Set</p>
+                        <p class="text-[13px] text-[#4B5563]">Dainty gold set for beach vibes</p>
+                        <div class="flex items-center space-x-2 pt-3">
+                            <img class="rounded-[70px]" src="../media/Vector.svg" alt="">
+                            <p class="text-[13px] text-[#111827]">4.7 (92)</p>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-[15px] text-[#111827] font-semibold">$40</p>
+                        <p class="text-[13px] text-[#4B5563] line-through">$55</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Best 5 -->
+            <div
+                class="bg-white rounded-[16px] border border-[#F1F1F2] overflow-hidden shadow-sm hover:shadow-md transition transform hover:scale-[1.01]">
+                <img src="https://i.pinimg.com/736x/01/48/1b/01481bbb3318e79ef293774205ba1183.jpg" alt="Bucket Hat"
+                    class="w-full h-[300px] object-cover">
+                <div class="p-5 md:p-6 flex justify-between items-start">
+                    <div>
+                        <p class="text-[15px] text-[#111827] font-semibold">Bucket Hat</p>
+                        <p class="text-[13px] text-[#4B5563]">Cotton pastel tone hat for sunny days</p>
+                        <div class="flex items-center space-x-2 pt-3">
+                            <img class="rounded-[70px]" src="../media/Vector.svg" alt="">
+                            <p class="text-[13px] text-[#111827]">4.6 (64)</p>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-[15px] text-[#111827] font-semibold">$30</p>
+                        <p class="text-[13px] text-[#4B5563] line-through">$39</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Best 6 -->
+            <div
+                class="bg-white rounded-[16px] border border-[#F1F1F2] overflow-hidden shadow-sm hover:shadow-md transition transform hover:scale-[1.01]">
+                <img src="https://a.1stdibscdn.com/multi-layered-diamond-pave-white-gold-domed-cocktail-ring-for-sale/1121189/j_98678621595259264060/9867862_master.jpg"
+                    alt="Layered Rings" class="w-full h-[300px] object-cover">
+                <div class="p-5 md:p-6 flex justify-between items-start">
+                    <div>
+                        <p class="text-[15px] text-[#111827] font-semibold">Layered Rings</p>
+                        <p class="text-[13px] text-[#4B5563]">Stackable rings with dreamy details</p>
+                        <div class="flex items-center space-x-2 pt-3">
+                            <img class="rounded-[70px]" src="../media/Vector.svg" alt="">
+                            <p class="text-[13px] text-[#111827]">4.8 (140)</p>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-[15px] text-[#111827] font-semibold">$48</p>
+                        <p class="text-[13px] text-[#4B5563] line-through">$62</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- section 6 -->
+    <!-- footer section -->
+    <section class=" border-2 border-[#E5E7EB] border-r-0 border-l-0">
+        <!-- parent div -->
+        <div class="w-[90%] mt-[60px] mb-[60px] m-auto grid  xl:grid-cols-4 md:grid-cols-3 md:space-y-[20px]">
+            <div class="space-y-2">
+
+                <div>
+                    <img class="pb-[20px]" src="../media/Logooooooo.svg" alt="">
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <span><img src="../media/facebook.svg" alt=""></span>
+                    <p class="text-[#4B5563]">Facebook</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <span><img src="../media/youtube.svg" alt=""></span>
+                    <p class="text-[#4B5563]">Youtube</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <span><img src="../media/telegram.svg" alt=""></span>
+                    <p class="text-[#4B5563]">Telegram</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <span><img src="../media/twitter.svg" alt=""></span>
+                    <p class="text-[#4B5563]">Twitter</p>
+                </div>
+            </div>
+
+            <div class="space-y-2">
+
+                <div>
+                    <p class="font-semibold pb-[20px]">Getting Started</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+
+                    <p class="text-[#4B5563]">Release Note</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <p class="text-[#4B5563]">Upgrade Guide</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+
+                    <p class="text-[#4B5563]">Browser Support</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <p class="text-[#4B5563]">Dark Mode</p>
+                </div>
+            </div>
+
+            <div class="space-y-2">
+
+                <div>
+                    <p class="font-semibold pb-[20px]">Explore</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+
+                    <p class="text-[#4B5563]">Prototyping</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <p class="text-[#4B5563]">Design Systems</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+
+                    <p class="text-[#4B5563]">Pricing</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <p class="text-[#4B5563]">Security</p>
+                </div>
+            </div>
+
+            <div class="space-y-2">
+
+                <div>
+                    <p class="font-semibold pb-[20px]">Community</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+
+                    <p class="text-[#4B5563]">Discussion Forms</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <p class="text-[#4B5563]">Code of conduct</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+
+                    <p class="text-[#4B5563]">Contributing</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <p class="text-[#4B5563]">API Reference</p>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+</body>
+
+</html>

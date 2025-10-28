@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP</title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- nav bar -->
+    <nav
+        class="bg-white shadow h-[80px] px-4 md:px-10 sm:px-6 lg:px-20  flex items-center justify-between fixed top-0 left-0 w-full z-50">
+
+        <!-- Logo -->
+        <div>
+            <img class="h-[30px]" src="../media/Logooooooo.svg" alt="Logo">
+        </div>
+
+        <!-- search bar would be hidden on small screen here -->
+        <div class="hidden md:flex flex-1 max-w-lg mx-4">
+            <input type="text" placeholder="search products..."
+                class="w-[400px] h-[42px] ml-[30px] pl-[24px] rounded-[10px] text-[#4B5563] bg-[#F8F8F8]">
+        </div>
+
+        <!-- icons -->
+        <div class="hidden md:flex items-center justify-between gap-[24px]">
+            <div>
+                <span>
+                    <img class="h-[30px]" src="../media/user-btn.svg" alt="">
+                </span>
+            </div>
+
+            <div>
+                <span>
+                    <img class="h-[30px]" src="../media/svg.svg" alt="">
+                </span>
+            </div>
+        </div>
+
+        <!-- Hamburger would be visible on small screen) -->
+        <button class="md:hidden flex items-center">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" class="w-7 h-7 text-gray-800">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 5.25h16.5M3.75 12h16.5m-16.5 6.75h16.5" />
+            </svg>
+
+    </nav>
+
+
+    <div class="pt-[100px] w-[90%] m-auto space-x-2 flex justify-between ">
+        <!-- categories -->
+        <div class="space-y-7  w-[20%]">
+
+            <div class="space-y-2">
+                <p class="font-semibold text-[24px] pb-[8px]">Categories</p>
+                <label class="flex items-center space-x-2">
+                    <input type="checkbox"
+                        class="w-[20px] h-[20px] text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                    <span class="text-[#4B5563]">Men's Fashion</span>
+                </label>
+
+                <label class="flex items-center space-x-2">
+                    <input type="checkbox"
+                        class="w-[20px] h-[20px] text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                    <span class="text-[#4B5563]">Women's Fashion</span>
+                </label>
+
+                <label class="flex items-center space-x-2">
+                    <input type="checkbox"
+                        class="w-[20px] h-[20px] text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                    <span class="text-[#4B5563]">Accessories</span>
+                </label>
+
+                <label class="flex items-center space-x-2">
+                    <input type="checkbox"
+                        class="w-[20px] h-[20px] text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                    <span class="text-[#4B5563]">Cosmetics</span>
+                </label>
+
+                <label class="flex items-center space-x-2">
+                    <input type="checkbox"
+                        class="w-[20px] h-[20px] text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                    <span class="text-[#4B5563]">Shoes</span>
+                </label>
+
+                <label class="flex items-center space-x-2">
+                    <input type="checkbox"
+                        class="w-[20px] h-[20px] text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                    <span class="text-[#4B5563]">Sports</span>
+                </label>
+
+                <label class="flex items-center space-x-2">
+                    <input type="checkbox"
+                        class="w-[20px] h-[20px] text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                    <span class="text-[#4B5563]">Kids & Toys</span>
+                </label>
+
+
+            </div>
+
+            <!-- Sort Order -->
+            <div class="space-y-2">
+                <p class="font-semibold text-[24px] pb-[8px]">Sort Order</p>
+                <label class="flex items-center space-x-2">
+                    <input type="checkbox"
+                        class="w-[20px] h-[20px] text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                    <span class="text-[#4B5563]">Most Popular</span>
+                </label>
+
+                <label class="flex items-center space-x-2">
+                    <input type="checkbox"
+                        class="w-[20px] h-[20px] text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                    <span class="text-[#4B5563]">Best Rating</span>
+                </label>
+
+                <label class="flex items-center space-x-2">
+                    <input type="checkbox"
+                        class="w-[20px] h-[20px] text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                    <span class="text-[#4B5563]">Newest</span>
+                </label>
+
+                <label class="flex items-center space-x-2">
+                    <input type="checkbox"
+                        class="w-[20px] h-[20px] text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                    <span class="text-[#4B5563]">Price Low - Hight</span>
+                </label>
+
+                <label class="flex items-center space-x-2">
+                    <input type="checkbox"
+                        class="w-[20px] h-[20px] text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                    <span class="text-[#4B5563]">Price Hight - Low</span>
+                </label>
+
+            </div>
+        </div>
+
+        <section class="w-[90%] m-auto ">
+            <div class="grid grid-cols-1 md:grid-cols-3 xl:grid-cols-4 md:space-x-5 md:space-y-">
+                <div class="items-center ">
+                    <!-- item -->
+                    <div>
+                        <img src="../media/Img1.svg" alt="">
+                    </div>
+
+                    <!-- item details -->
+                    <div class="flex space-x-7 ">
+                        <div class="gap-y-3 pt-4">
+                            <p class="text-[15px]  text-[#111827] font-semibold">Black Automatic Watch</p>
+                            <p class="text-[13px] text-[#4B5563]">Accessories</p>
+                            <div class="flex items-center space-x-2 pt-4">
+                                <span><img class="rounded-[70px]" src="../media/Vector.svg" alt=""></span>
+                                <p>4.9 (98)</p>
+                            </div>
+                        </div>
+                        <div class="items-end align-baseline pt-4">
+                            <p class="text-[15px] text-[#111827] font-semibold">$169.99</p>
+                            <p class="text-[13px] text-[#4B5563] line-through items-end">$199.99</p>
+                        </div>
+                    </div>
+
+                </div>
+                 
+            </div>
+
+            
+
+
+
+        </section>
+    </div>
+    
+
+
+
+    <!-- footer section -->
+
+    <section class=" border-2 border-[#E5E7EB] border-r-0 border-l-0">
+
+        <div class="w-[90%] mt-[60px] mb-[60px] m-auto grid  xl:grid-cols-4 md:grid-cols-3 md:space-y-[20px]">
+            <div class="space-y-2">
+
+                <div>
+                    <img class="pb-[20px]" src="../media/Logooooooo.svg" alt="">
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <span><img src="../media/facebook.svg" alt=""></span>
+                    <p class="text-[#4B5563]">Facebook</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <span><img src="../media/youtube.svg" alt=""></span>
+                    <p class="text-[#4B5563]">Youtube</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <span><img src="../media/telegram.svg" alt=""></span>
+                    <p class="text-[#4B5563]">Telegram</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <span><img src="../media/twitter.svg" alt=""></span>
+                    <p class="text-[#4B5563]">Twitter</p>
+                </div>
+            </div>
+
+            <div class="space-y-2">
+
+                <div>
+                    <p class="font-semibold pb-[20px]">Getting Started</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+
+                    <p class="text-[#4B5563]">Release Note</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <p class="text-[#4B5563]">Upgrade Guide</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+
+                    <p class="text-[#4B5563]">Browser Support</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <p class="text-[#4B5563]">Dark Mode</p>
+                </div>
+            </div>
+
+            <div class="space-y-2">
+
+                <div>
+                    <p class="font-semibold pb-[20px]">Explore</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+
+                    <p class="text-[#4B5563]">Prototyping</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <p class="text-[#4B5563]">Design Systems</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+
+                    <p class="text-[#4B5563]">Pricing</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <p class="text-[#4B5563]">Security</p>
+                </div>
+            </div>
+
+            <div class="space-y-2">
+
+                <div>
+                    <p class="font-semibold pb-[20px]">Community</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+
+                    <p class="text-[#4B5563]">Discussion Forms</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <p class="text-[#4B5563]">Code of conduct</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+
+                    <p class="text-[#4B5563]">Contributing</p>
+                </div>
+
+                <div class="flex items-center space-x-2">
+                    <p class="text-[#4B5563]">API Reference</p>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+
+
+</body>
+
+</html>
